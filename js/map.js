@@ -9,7 +9,7 @@ let map;
 let geoLayer;
 let markerSeleccionado = null;
 
-const MAPTILER_KEY = "j4zAW83dNrfEbSRUvYN0";
+const MAPTILER_KEY = "9hrA1OTqppvsanwYSEAT";
 const MAP_STYLE    = "hybrid-v4";
 
 let markerUbicacion  = null;
